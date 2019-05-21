@@ -30,13 +30,13 @@
 <H4>3.8.未发货或拦单成功同意退款接口</H4>
 <p><img src="http://img.aipaike.com/group1/M00/1F/E2/eSufwFzjsN-AbrsYAACUPjmAuQE651.png"/></p>
 <H4>3.9.拒绝退款/退货</H4>
-<p><img src="http://img.aipaike.com/group1/M00/1F/E2/eSufwFzjsOSAQuIbAADeEhKCtAA889.png"/></p>
+<p><img src="http://img.aipaike.com/group1/M00/1F/E3/eSufwFzjsOSAQuIbAADeEhKCtAA889.png"/></p>
 <H4>3.10.收货接口</H4>
-<p><img src="http://img.aipaike.com/group1/M00/1F/E2/eSufwFzjsOiAGcOOAACK1bX9c9s283.png"/></p>
+<p><img src="http://img.aipaike.com/group1/M00/1F/E3/eSufwFzjsOiAGcOOAACK1bX9c9s283.png"/></p>
 <H3>4.附录</H3>
 <H4>4.1.订单状态</H4>
-<p><img src="http://img.aipaike.com/group1/M00/1F/E2/eSufwFzjsO-AHLmiAABolx2fV3c390.png"/></p>
+<p><img src="http://img.aipaike.com/group1/M00/1F/E3/eSufwFzjsO-AHLmiAABolx2fV3c390.png"/></p>
 <H4>4.2.退款状态</H4>
-<p><img src="http://img.aipaike.com/group1/M00/1F/E2/eSufwFzjsO-AUFRZAACZmFcH6Rs083.png"/></p>
+<p><img src="http://img.aipaike.com/group1/M00/1F/E3/eSufwFzjsO-AUFRZAACZmFcH6Rs083.png"/></p>
 <H4>4.3.测试范例</H4>
 <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 请下载附件压缩包DoTest.rar</p>
