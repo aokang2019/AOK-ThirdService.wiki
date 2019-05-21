@@ -1,3 +1,4 @@
+<p><img src="https://wwwjs.aipaike.com/resources/shop/images/aipaikelogo.png"/></p><H1>标准对外接口文档</H1>
 <H3>1.编写目的</H3>
 <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 本文档主要是为了外部系统接入商品库存,订单信息,发货等相关的接口对接。</p>
 <H3>2.对接流程</H3>
