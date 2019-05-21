@@ -38,4 +38,4 @@
 <H4>4.2.退款状态</H4>
 <p><img src="http://img.aipaike.com/group1/M00/1F/E2/eSufwFzjsO-AUFRZAACZmFcH6Rs083.png"/></p>
 <H4>4.3.测试范例</H4>
-<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 请见下载附件压缩包DoTest.rar</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 请下载附件压缩包DoTest.rar</p>
